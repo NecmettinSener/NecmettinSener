@@ -1,26 +1,24 @@
 <p align="center">
-  <a href="https://necmettinsener.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/kapak-koyu.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/kapak-acik.svg">
-      <img src="./assets/kapak-acik.svg" width="100%" alt="Necmettin Şener, animated banner drawn with small dots. Opens necmettinsener.com.">
+      <img src="./assets/kapak-acik.svg" width="100%" alt="Necmettin Şener. Animated banner with flowing chrome on night blue.">
     </picture>
-  </a>
 </p>
 
 Hi, I'm Necmettin, from Bursa, Türkiye. I make small tools for everyday problems: an internet connection that keeps dropping, an AI quota that might run out too early, too many news sources to follow. I decide what each tool should do and how it should behave, and I build it with AI coding agents.
 
-**New here?** Start with [agentkit-duo-free](https://github.com/NecmettinSener/agentkit-duo-free) if you use Claude Code or Codex. For everything else, go to [necmettinsener.com](https://necmettinsener.com).
+**New here?** Start with [agentkit-duo-free](https://github.com/NecmettinSener/agentkit-duo-free) if you use Claude Code or Codex.
 
 ## What I'm working on
 
 <p align="center">
-  <a href="https://necmettinsener.com/en/projects/agentkit-duo/"><img src="./assets/kart-agentkit.svg" width="390" alt="AgentKit Duo: skills that work in both Claude Code and Codex"></a>
-  <a href="https://necmettinsener.com/en/projects/kerte/"><img src="./assets/kart-kerte.svg" width="390" alt="Kerte: a Windows widget that shows whether your AI quota will last"></a>
-  <a href="https://necmettinsener.com/en/projects/network-arac/"><img src="./assets/kart-network-arac.svg" width="390" alt="Network Araç: a local panel that measures and records internet outages"></a>
-  <a href="https://necmettinsener.com/en/projects/haberler/"><img src="./assets/kart-haberler.svg" width="390" alt="Haberler: a personal feed that ranks 46 news sources by importance"></a>
-  <a href="https://necmettinsener.com/en/projects/turkish-a1/"><img src="./assets/kart-turkish-a1.svg" width="390" alt="Turkish A1 Bundle: 300 words and 600 Anki cards for beginners"></a>
-  <a href="https://necmettinsener.com"><img src="./assets/kart-site.svg" width="390" alt="necmettinsener.com: projects, writing and contact"></a>
+  <a href="https://github.com/NecmettinSener/agentkit-duo-free"><img src="./assets/kart-agentkit.svg" width="390" alt="AgentKit Duo: skills that work in both Claude Code and Codex"></a>
+  <img src="./assets/kart-kerte.svg" width="390" alt="Kerte: a Windows widget that shows whether your AI quota will last">
+  <img src="./assets/kart-network-arac.svg" width="390" alt="Network Araç: a local panel that measures and records internet outages">
+  <img src="./assets/kart-haberler.svg" width="390" alt="Haberler: a personal feed that ranks 46 news sources by importance">
+  <a href="https://nsener.gumroad.com/l/turkish-a1-bundle"><img src="./assets/kart-turkish-a1.svg" width="390" alt="Turkish A1 Bundle: 300 words and 600 Anki cards for beginners"></a>
+  <img src="./assets/kart-site.svg" width="390" alt="necmettinsener.com, being redesigned">
 </p>
 
 **You can use these today**
@@ -37,7 +35,7 @@ Hi, I'm Necmettin, from Bursa, Türkiye. I make small tools for everyday problem
 ## A look at Kerte
 
 <p align="center">
-  <a href="https://necmettinsener.com/en/projects/kerte/"><img src="./assets/kerte-tur.gif" width="640" alt="Short tour of the Kerte widget with demo data"></a>
+  <img src="./assets/kerte-tur.gif" width="640" alt="Short tour of the Kerte widget with demo data">
 </p>
 <p align="center"><sub>In development. The numbers shown are demo data.</sub></p>
 
@@ -51,7 +49,7 @@ If you use both on one repo, this article explains how they can share one set of
 
 A question about a tool, a bug or an idea are all good reasons to write.
 
-[contact@necmettinsener.com](mailto:contact@necmettinsener.com) · [necmettinsener.com](https://necmettinsener.com) · [LinkedIn](https://linkedin.com/in/nsener) · [dev.to](https://dev.to/necmettinsener)
+[contact@necmettinsener.com](mailto:contact@necmettinsener.com) · [LinkedIn](https://linkedin.com/in/nsener) · [dev.to](https://dev.to/necmettinsener)
 
 <details>
 <summary><b>Türkçe</b></summary>
@@ -66,6 +64,6 @@ Merhaba, ben Necmettin. Bursa'dayım. Kopan internet, erken biten AI kotası, ta
 - **Network Araç**: İnternet kesintilerini ölçüp kaydeden, kendi bilgisayarında çalışan panel. Geliştiriliyor.
 - **Haberler**: 46 kaynağı önem sırasına koyan haber akışı. Şimdilik yalnız kendim kullanıyorum.
 
-Projelerin ayrıntıları [necmettinsener.com](https://necmettinsener.com) adresinde. Bana [contact@necmettinsener.com](mailto:contact@necmettinsener.com) üzerinden yazabilirsin.
+Sitem necmettinsener.com yeniden tasarlanıyor. Bana [contact@necmettinsener.com](mailto:contact@necmettinsener.com) üzerinden yazabilirsin.
 
 </details>
